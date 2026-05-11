@@ -54,7 +54,7 @@ I enjoy writing about AI systems, memory, reasoning, and practical implementatio
 
 ## Connect with me
 
-- **LinkedIn:** [linkedin.com/in/noshitha-juttu-0264a0167](https://www.linkedin.com/in/noshitha-juttu-0264a0167)
+- **LinkedIn:** [linkedin.com/in/noshitha-juttu-0264a0167](https://www.linkedin.com/in/noshitha-juttu)
 - **Hugging Face:** [huggingface.co/Noshitha98](https://huggingface.co/Noshitha98)
 - **Portfolio:** [portfolio/noshitha-juttu](https://noshitha-juttu-portfolio.vercel.app/)
 
