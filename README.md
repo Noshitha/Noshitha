@@ -14,7 +14,7 @@
 
 ## 🎯 About Me
 
-I'm building at the intersection of **applied AI, NLP systems, data platforms, and agentic workflows**.
+I'm a researcher at **UMass BioNLP Lab** working on **multi-agent debate frameworks** and **RAG systems**, and building at the intersection of **applied AI, NLP systems, on-device ML**, and **agentic workflows**. Former AI/Data Engineer at Deloitte with production experience in data platforms and ML infrastructure.
 
 ### 💡 My Focus Areas
 
@@ -49,6 +49,33 @@ mindmap
 
 ---
 
+## 🔭 Currently Working On
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 Research @ UMass BioNLP
+- Multi-agent debate frameworks
+- RAG system architectures
+- Training-free self-improvement
+- Clinical reasoning with graphs
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ Building
+- SnapOn: On-device memory assistant
+- Production-grade edge ML pipelines
+- Agentic workflows with LangGraph
+- Explainable AI systems
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -62,6 +89,43 @@ mindmap
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Noshitha&theme=tokyo-night&hide_border=true&area=true)
 
 </div>
+
+---
+
+## 🌟 Project Spotlight: SnapOn
+
+<div align="center">
+
+[![SnapOn](https://img.shields.io/badge/🧠_SnapOn-On--Device_Memory_Assistant-blueviolet?style=for-the-badge)](https://github.com/Noshitha/ExecuTorch-Edge-SnapOn)
+
+</div>
+
+**An on-device memory assistant for dementia patients** that remembers people, objects, and context using vision and voice — keeping all data local and private.
+
+<details>
+<summary>🔍 Why SnapOn Matters</summary>
+<br>
+
+Unlike cloud-based assistants, SnapOn runs **entirely on-device** using edge ML:
+- ✅ **Privacy-first**: All data stays local on the phone
+- ✅ **Real-time**: NPU-accelerated inference with Qualcomm Hexagon
+- ✅ **Offline-capable**: No internet required for core features
+- ✅ **Production-ready**: Built for Samsung Galaxy S25 Ultra
+
+**Tech Highlights:**
+- ExecuTorch 1.3 with Qualcomm QNN delegate for NPU acceleration
+- MobileFaceNet for face recognition
+- Whisper (on-device STT) + Piper (TTS)
+- CameraX + ML Kit face detection
+- Room Database for local memory storage
+
+**Use Cases:**
+- 📸 Remember where you put your keys or glasses
+- 👤 Recognize family members and recall their relationship
+- 🗣️ Voice-based memory retrieval and storage
+- 🏠 Scene understanding for contextual assistance
+
+</details>
 
 ---
 
@@ -230,6 +294,30 @@ I enjoy writing about AI systems, memory, reasoning, and practical implementatio
 
 > *"I like building systems that don't just generate output, but reason better, retrieve better, and hold up better in real use."*
 
+---
+
+### 📈 Contribution Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
 ![Profile Views](https://komarev.com/ghpvc/?username=Noshitha&color=blueviolet&style=for-the-badge)
+[![GitHub followers](https://img.shields.io/github/followers/Noshitha?style=for-the-badge&logo=github)](https://github.com/Noshitha?tab=followers)
+
+---
+
+### 🎵 Currently Coding To
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31cjk6h6kkvdxslpbh5dddmwunuy&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
+
+</div>
+
+---
+
+<div align="center">
+
+### 🏆 GitHub Trophies
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=Noshitha&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
