@@ -268,8 +268,7 @@ I enjoy writing about AI systems, memory, reasoning, and practical implementatio
 
 <div align="center">
 
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@noshitha)
-[![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/noshitha)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@noshithanoshi)
 
 </div>
 
@@ -296,19 +295,8 @@ I enjoy writing about AI systems, memory, reasoning, and practical implementatio
 
 ---
 
-### 📈 Contribution Activity
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
 ![Profile Views](https://komarev.com/ghpvc/?username=Noshitha&color=blueviolet&style=for-the-badge)
 [![GitHub followers](https://img.shields.io/github/followers/Noshitha?style=for-the-badge&logo=github)](https://github.com/Noshitha?tab=followers)
-
----
-
-### 🎵 Currently Coding To
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31cjk6h6kkvdxslpbh5dddmwunuy&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&bar_color=53b14f&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
 
 </div>
 
