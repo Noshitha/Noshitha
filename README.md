@@ -1,63 +1,235 @@
+<div align="center">
+  
 # Hi, I'm Noshitha 👋
 
-I'm an MS in Computer Science student at UMass Amherst and a former AI/Data Engineer at Deloitte, building at the intersection of **applied AI, NLP systems, data platforms, and agentic workflows**.
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=800&lines=MS+Computer+Science+%40+UMass+Amherst;Former+AI%2FData+Engineer+%40+Deloitte;Building+Applied+AI+%26+NLP+Systems;Crafting+Production-Grade+ML+Infrastructure)](https://git.io/typing-svg)
 
-I’m especially interested in:
-- LLM systems and evaluation
-- retrieval, memory, and reasoning workflows
-- graph + agent orchestration
-- production-grade data and ML infrastructure
-- AI products that need reliability, explainability, and real-world usefulness
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noshitha-juttu)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge&logoColor=black)](https://huggingface.co/Noshitha98)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://noshitha-juttu-portfolio.vercel.app/)
 
-## What I work on
+</div>
+
+---
+
+## 🎯 About Me
+
+I'm building at the intersection of **applied AI, NLP systems, data platforms, and agentic workflows**.
+
+### 💡 My Focus Areas
+
+```mermaid
+mindmap
+  root((Applied AI))
+    LLM Systems
+      Evaluation
+      Reasoning
+    Retrieval & Memory
+      RAG Pipelines
+      Knowledge Graphs
+    Agent Orchestration
+      Multi-Agent Systems
+      Debate & Reflection
+    ML Infrastructure
+      Production Deployment
+      Reliability & Explainability
+```
+
+<details>
+<summary>🔍 What drives my work</summary>
+<br>
+
+- **LLM systems and evaluation** → Building reliable, measurable AI applications
+- **Retrieval, memory, and reasoning workflows** → Making AI systems smarter and more contextual
+- **Graph + agent orchestration** → Creating explainable, structured AI reasoning
+- **Production-grade data and ML infrastructure** → Scaling AI from prototype to production
+- **AI products that work** → Reliability, explainability, and real-world usefulness
+
+</details>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Noshitha&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Noshitha&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Noshitha&theme=tokyonight&hide_border=true)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Noshitha&theme=tokyo-night&hide_border=true&area=true)
+
+</div>
+
+---
+
+## 🚀 What I Work On
 
 My recent work has focused on turning AI ideas into usable systems:
 
-- **Multi-agent reasoning and debate systems** for training-free self-improvement, reflection, and reasoning analysis
-- **RAG-based research copilots** that retrieve papers, summarize findings, cluster themes, and reduce manual literature review
-- **Graph-native clinical reasoning prototypes** using Neo4j and agent orchestration for explainable, patient-specific follow-up support
-- **Portfolio and product prototypes** that present research, projects, and technical work clearly for real users
+<table>
+<tr>
+<td width="50%">
 
-## Featured Projects
+### 🤖 Multi-Agent Reasoning
+Explores multi-agent debate, self-reflection, and training-free self-improvement in language models
 
-### Agentic AI: Multi-Agent Debate
-Explores multi-agent debate, self-reflection, and training-free self-improvement in language models, including GRPO-inspired feedback loops and reasoning dynamics.
+**Key Features:**
+- GRPO-inspired feedback loops
+- Reasoning dynamics analysis
+- Self-improving agent systems
 
-### RAG Research Copilot
-A multi-agent research assistant built with LangGraph, LangChain, and MCP for paper retrieval, summarization, clustering, and visualization.
+</td>
+<td width="50%">
 
-### Neo4j + RocketRide Clinical Graph Demo
-A graph-native prototype for explainable, patient-specific follow-up reasoning in head & neck care, combining guideline-style reasoning with anatomy-aware context.
+### 📚 RAG Research Copilot
+Multi-agent research assistant for paper retrieval and analysis
 
-### Personal Portfolio
-A portfolio site built with Next.js, React, TypeScript, and Tailwind CSS to showcase my AI systems work, NLP/retrieval projects, data engineering background, and publications.
+**Tech Stack:**
+- LangGraph & LangChain
+- MCP integration
+- Clustering & visualization
 
-## Tech I use
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🏥 Clinical Reasoning Graph
+Graph-native prototype for explainable patient follow-up reasoning
+
+**Highlights:**
+- Neo4j knowledge graphs
+- Guideline-style reasoning
+- Anatomy-aware context
+
+</td>
+<td width="50%">
+
+### 🎨 Personal Portfolio
+Showcase of AI systems work and projects
+
+**Built With:**
+- Next.js & React
+- TypeScript & Tailwind
+- Vercel deployment
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+### AI/ML & NLP
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![LangChain](https://img.shields.io/badge/🦜_LangChain-2C3E50?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-FFD21E?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+### Data & Infrastructure
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+### Frontend & Tools
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+</div>
+
+<details>
+<summary>📦 Detailed Tech Breakdown</summary>
+<br>
 
 **Languages:** Python, SQL, TypeScript, Java, C++  
 **AI/ML:** PyTorch, LangChain, LangGraph, RAG pipelines, LLM evaluation, NLP  
 **Data & Infra:** Spark, Databricks, Airflow, AWS, ETL/ELT, data pipelines  
 **Apps & Tools:** React, Next.js, Tailwind CSS, Streamlit, Neo4j, Git, Vercel
 
-## What I'm looking for
-
-I’m currently interested in roles where I can work on:
-- applied AI engineering
-- AI/ML infrastructure
-- LLM products and evaluation systems
-- data platforms for intelligent applications
-- software roles with strong technical ownership
-
-## Publications / Writing
-
-I enjoy writing about AI systems, memory, reasoning, and practical implementation ideas alongside building them.
-
-## Connect with me
-
-- **LinkedIn:** [linkedin.com/in/noshitha-juttu](https://www.linkedin.com/in/noshitha-juttu)
-- **Hugging Face:** [huggingface.co/Noshitha98](https://huggingface.co/Noshitha98)
-- **Portfolio:** [portfolio/noshitha-juttu](https://noshitha-juttu-portfolio.vercel.app/)
+</details>
 
 ---
 
-> I like building systems that don’t just generate output, but reason better, retrieve better, and hold up better in real use.
+## 💼 What I'm Looking For
+
+I’m currently interested in roles where I can work on:
+
+<table>
+<tr>
+<td align="center" width="20%">
+<img src="https://cdn-icons-png.flaticon.com/512/8637/8637099.png" width="60" height="60" alt="AI Engineering"/>
+<br><b>Applied AI Engineering</b>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn-icons-png.flaticon.com/512/2282/2282188.png" width="60" height="60" alt="ML Infrastructure"/>
+<br><b>AI/ML Infrastructure</b>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn-icons-png.flaticon.com/512/4341/4341134.png" width="60" height="60" alt="LLM Products"/>
+<br><b>LLM Products & Evaluation</b>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" width="60" height="60" alt="Data Platforms"/>
+<br><b>Data Platforms</b>
+</td>
+<td align="center" width="20%">
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055644.png" width="60" height="60" alt="Technical Ownership"/>
+<br><b>Technical Ownership</b>
+</td>
+</tr>
+</table>
+
+---
+
+## 📝 Publications & Writing
+
+I enjoy writing about AI systems, memory, reasoning, and practical implementation ideas alongside building them.
+
+<div align="center">
+
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@noshitha)
+[![Dev.to](https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/noshitha)
+
+</div>
+
+---
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noshitha-juttu)
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-FFD21E?style=for-the-badge&logoColor=black)](https://huggingface.co/Noshitha98)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://noshitha-juttu-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:njuttu@umass.edu)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 My Philosophy
+
+> *"I like building systems that don't just generate output, but reason better, retrieve better, and hold up better in real use."*
+
+![Profile Views](https://komarev.com/ghpvc/?username=Noshitha&color=blueviolet&style=for-the-badge)
+
+</div>
