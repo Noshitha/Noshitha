@@ -80,16 +80,21 @@ mindmap
 
 <div align="center">
 
-<a href="https://github.com/Noshitha">
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Noshitha&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Noshitha&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-</a>
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Noshitha&theme=tokyonight)
 
 </div>
 
 <div align="center">
-  
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Noshitha&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Noshitha&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Noshitha&theme=tokyonight&utcOffset=8)
+
+</div>
+
+<div align="center">
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Noshitha&theme=tokyonight)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Noshitha&theme=tokyonight)
 
 </div>
 
