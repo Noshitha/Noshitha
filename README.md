@@ -98,6 +98,12 @@ mindmap
 
 </div>
 
+<div align="center">
+
+[![Noshitha's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Noshitha&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Noshitha)
+
+</div>
+
 ---
 
 ## 🌟 Project Spotlight: SnapOn
