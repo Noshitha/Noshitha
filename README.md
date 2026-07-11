@@ -318,8 +318,3 @@ I enjoy writing about AI systems, memory, reasoning, and practical implementatio
 
 <div align="center">
 
-### 🏆 GitHub Trophies
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Noshitha&theme=tokyonight&no-frame=true&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
